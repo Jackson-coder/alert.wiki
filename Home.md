@@ -1,3 +1,3 @@
 Welcome to the alert wiki!
 
-![](https://github.com/Jackson-coder/alert/blob/yolopose/result/demo.mp4)
+<iframe height=640 width=640 src="https://github.com/Jackson-coder/alert/blob/yolopose/result/demo.mp4">
